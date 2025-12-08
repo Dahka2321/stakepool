@@ -67,7 +67,7 @@
     "ethers": "5.7.0",
     "@lens-protocol/react-web": "1.0.0",
     "@zerodev/sdk": "4.0.0",
-    "valtio": "1.10.0",
+    "valtio": "2.2.0",
     "immer": "9.0.0",
     "use-debounce": "9.0.0",
     "react-use": "17.3.0",
